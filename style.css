@@ -1,0 +1,139 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+body {
+    line-height: 1.5;
+    background: hsl(30, 38%, 92%);
+    padding-inline: 15px; /**/
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+    padding-block: 0;
+    font-size: 14px; /**/
+}
+
+.product-card {
+    max-width: 345px; /**/
+    border-radius: 10px;
+    overflow: hidden;
+    background: hsl(0, 0%, 100%);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+.product-image img {
+    max-height: 300px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center 90%;
+}
+
+.product-content {
+    padding-inline: 28px; /**/
+    padding-block: 23px; /**/
+}
+
+.category {
+    text-transform: uppercase;
+    color: hsl(228, 12%, 48%);
+    letter-spacing: 5px;
+    font-size: 13px; /**/
+    margin-bottom: 10px; /**/
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+}
+
+.heading {
+    line-height: 1;
+    font-family: 'Fraunces', sans-serif;
+    font-weight: 700;
+    margin-bottom: 16px; /**/
+    color: hsl(212, 21%, 14%);
+    font-size: 32px; /**/
+}
+
+.description {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 15px; /**/
+    color: hsl(228, 12%, 48%);
+    font-weight: 500;
+}
+
+.current-price {
+    color: hsl(158, 36%, 37%);
+    font-family: 'Fraunces', sans-serif;
+    font-weight: 700;
+    font-size: 32px; /**/
+}
+
+.original-price {
+    color: hsl(228, 12%, 48%);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+}
+
+.price-group {
+    display: flex;
+    align-items: center;
+    gap: 25px; /**/
+    margin-bottom: 13px; /**/
+}
+
+.btn-cart {
+    background-color: hsl(158, 36%, 37%);
+    color: hsl(0, 0%, 100%);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px; /**/
+    width: 100%;
+    padding-block: 20px; /**/
+    border-radius: 10px;
+    border: none;
+}
+
+.btn-cart:hover {
+    background: hsl(158, 42%, 18%);
+    cursor: pointer;
+}
+
+@media (min-width: 768px) {
+    .product-card {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        max-width: 600px;
+    }
+
+    .product-image img {
+        max-height: none;
+        height: 100%;
+        object-position: center;
+    }
+
+    .product-content {
+        padding-inline: 28px; /**/
+        padding-block: 23px 35px; /**/
+    }
+
+    .category {
+        margin-bottom: 18px; /**/
+    }
+
+    .heading {
+        margin-bottom: 25px; /**/
+    }
+
+    .price-group {
+        margin-bottom: 20px; /**/
+    }
+}
