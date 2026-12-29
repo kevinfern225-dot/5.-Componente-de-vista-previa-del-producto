@@ -6,9 +6,18 @@
     margin: 0;
 }
 
+:root {
+    --color-body: hsl(30, 38%, 92%);
+    --color-card: hsl(0, 0%, 100%);
+    --color-text: hsl(228, 12%, 48%);
+    --color-heading: hsl(212, 21%, 14%);
+    --color-btn: hsl(158, 36%, 37%);
+    --color-btn-hover: hsl(158, 42%, 18%);
+}
+
 body {
     line-height: 1.5;
-    background: hsl(30, 38%, 92%);
+    background: var(--color-body);
     padding-inline: 0.9375rem; 
     display: grid;
     place-items: center;
@@ -21,7 +30,7 @@ body {
     max-width: 21.5625rem; 
     border-radius: 10px;
     overflow: hidden;
-    background: hsl(0, 0%, 100%);
+    background: var(--color-card);
 }
 
 img {
@@ -43,7 +52,7 @@ img {
 
 .category {
     text-transform: uppercase;
-    color: hsl(228, 12%, 48%);
+    color: var(--color-text);
     letter-spacing: 5px;
     font-size: 0.8125rem; 
     margin-bottom: 0.625rem; 
@@ -56,26 +65,26 @@ img {
     font-family: 'Fraunces', sans-serif;
     font-weight: 700;
     margin-bottom: 1rem;
-    color: hsl(212, 21%, 14%);
+    color: var(--color-heading);
     font-size: 2rem; 
 }
 
 .description {
     font-family: 'Montserrat', sans-serif;
     margin-bottom: 0.9375rem; 
-    color: hsl(228, 12%, 48%);
+    color: var(--color-text);
     font-weight: 500;
 }
 
 .current-price {
-    color: hsl(158, 36%, 37%);
+    color: var(--color-btn);
     font-family: 'Fraunces', sans-serif;
     font-weight: 700;
     font-size: 2rem;
 }
 
 .original-price {
-    color: hsl(228, 12%, 48%);
+    color: var(--color-text);
     font-family: 'Montserrat', sans-serif;
     font-weight: 500;
 }
@@ -88,8 +97,8 @@ img {
 }
 
 .btn-cart {
-    background-color: hsl(158, 36%, 37%);
-    color: hsl(0, 0%, 100%);
+    background-color: var(--color-btn);
+    color: var(--color-card);
     font-family: 'Montserrat', sans-serif;
     font-weight: 700;
     display: flex;
@@ -104,7 +113,7 @@ img {
 }
 
 .btn-cart:hover {
-    background: hsl(158, 42%, 18%);
+    background: var(--color-btn-hover);
     cursor: pointer;
 }
 
