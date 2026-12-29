@@ -9,16 +9,16 @@
 body {
     line-height: 1.5;
     background: hsl(30, 38%, 92%);
-    padding-inline: 15px; /**/
+    padding-inline: 0.9375rem; 
     display: grid;
     place-items: center;
     min-height: 100vh;
     padding-block: 0;
-    font-size: 14px; /**/
+    font-size: 0.875rem; 
 }
 
 .product-card {
-    max-width: 345px; /**/
+    max-width: 21.5625rem; 
     border-radius: 10px;
     overflow: hidden;
     background: hsl(0, 0%, 100%);
@@ -37,16 +37,16 @@ img {
 }
 
 .product-content {
-    padding-inline: 28px; /**/
-    padding-block: 23px; /**/
+    padding-inline: 1.75rem; 
+    padding-block: 1.4375rem;
 }
 
 .category {
     text-transform: uppercase;
     color: hsl(228, 12%, 48%);
     letter-spacing: 5px;
-    font-size: 13px; /**/
-    margin-bottom: 10px; /**/
+    font-size: 0.8125rem; 
+    margin-bottom: 0.625rem; 
     font-family: 'Montserrat', sans-serif;
     font-weight: 500;
 }
@@ -55,14 +55,14 @@ img {
     line-height: 1;
     font-family: 'Fraunces', sans-serif;
     font-weight: 700;
-    margin-bottom: 16px; /**/
+    margin-bottom: 1rem;
     color: hsl(212, 21%, 14%);
-    font-size: 32px; /**/
+    font-size: 2rem; 
 }
 
 .description {
     font-family: 'Montserrat', sans-serif;
-    margin-bottom: 15px; /**/
+    margin-bottom: 0.9375rem; 
     color: hsl(228, 12%, 48%);
     font-weight: 500;
 }
@@ -71,7 +71,7 @@ img {
     color: hsl(158, 36%, 37%);
     font-family: 'Fraunces', sans-serif;
     font-weight: 700;
-    font-size: 32px; /**/
+    font-size: 2rem;
 }
 
 .original-price {
@@ -83,8 +83,8 @@ img {
 .price-group {
     display: flex;
     align-items: center;
-    gap: 25px; /**/
-    margin-bottom: 13px; /**/
+    gap: 1.5625rem; 
+    margin-bottom: 0.8125rem;
 }
 
 .btn-cart {
@@ -95,11 +95,12 @@ img {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 15px; /**/
+    gap: 0.9375rem; 
     width: 100%;
-    padding-block: 20px; /**/
+    padding-block: 1.25rem;
     border-radius: 10px;
     border: none;
+    font-size: inherit;
 }
 
 .btn-cart:hover {
@@ -107,7 +108,7 @@ img {
     cursor: pointer;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 48rem) { 
     .product-card {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -121,19 +122,19 @@ img {
     }
 
     .product-content {
-        padding-inline: 28px; /**/
-        padding-block: 23px 35px; /**/
+        padding-inline: 1.75rem; 
+        padding-block: 1.4375rem 2.1875rem; 
     }
 
     .category {
-        margin-bottom: 18px; /**/
+        margin-bottom: 1.125rem; 
     }
 
     .heading {
-        margin-bottom: 25px; /**/
+        margin-bottom: 1.5625rem; 
     }
 
     .price-group {
-        margin-bottom: 20px; /**/
+        margin-bottom: 1.25rem; 
     }
 }
