@@ -29,7 +29,8 @@ body {
 .product-card {
     max-width: 21.5625rem; 
     border-radius: 10px;
-    overflow: hidden;
+    overflow: hidden; /* recorta todo el contenido hijo que intente sobresalir de los borde de la caja principal, 
+    como la tarjeta tiene border-radius y la imagen tiene puntas cuadras por naturaleza, la propiedad funciona como una tijera que recorta las esquinas de la foto para que respeten el redondeado */
     background: var(--color-card);
 }
 
@@ -41,8 +42,10 @@ img {
 .product-image img {
     max-height: 300px;
     width: 100%;
-    object-fit: cover;
-    object-position: center 90%;
+    object-fit: cover; /* le indica a la imagen como ajustarse dentro de un espacio que tiene un ancho y alto forzados sin deformarse, 
+    evita que el perfume se vea aplastada o estirada cuando se limita su altura (max-height: 300px) o cuando se le hace llenar toda la columna izquierda en escritorio. mantiene la proporcion real de la foto y recorta lo que sobra por los bordes */
+    object-position: center 90%; /* mueve la foto por dentro del recorte que hizo el object-fit: cover, como si se deslizara una fotografia dentro de un marco.
+    el center lo centra horizontalmente y el 90% lo sube */
 }
 
 .product-content {
@@ -119,8 +122,10 @@ img {
 
 @media (min-width: 48rem) { 
     .product-card {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
+        display: grid; /* convierte la tarjeta en una cuadricula bidimensional (de filas y columnas), permitiendo acomodar a sus hijos directos (picture y product-content) en celdas organizadas.
+        ademas de habilitar las columnas, hace que ambas mitades tengan exactamente la misma altura, evitando que quede un espacio vacio debajo de la foto o del texto */
+        grid-template-columns: 1fr 1fr; /* define cuantas columnas tiene la cuadricula y cuanto mide cada una. 1fr significa "una fraccion del espacio disponible".
+        como hay dos 1fr, divide el ancho total de la tarjeta (600px) en dos colmnas de exactamente el mismo tamaño (50% para la foto a la izquierda y 50% para el texto a la derecha). */
         max-width: 600px;
     }
 
